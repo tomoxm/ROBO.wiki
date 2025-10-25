@@ -19,7 +19,8 @@ Welcome to the ROBO wiki!
 
 ## Fan:
 [Mosfet AOD4184A - turn on / off Fan](https://techfun.sk/produkt/dual-mosfet-pwm-regulator-aod4184a/)
-[Fan 12V - 5.4W]()
+[Fan 12V - 5.4W - 120mm](https://www.drotik-elektro.sk/arduino-platforma/177187-ventilator-120x25mm-12vdc.html)
+[Battery box for Fan 3x18650](https://www.laskakit.cz/en/bateriovy-box-3x18650-dratove-vyvody/)
 
 ## Port Extender
 []
@@ -27,14 +28,8 @@ Welcome to the ROBO wiki!
 
 TODO:
 
-2x ventilator:
-https://techfun.sk/produkt/ventilator-2-pinovy-bocny-12v/
-
 3x extender:
 https://techfun.sk/produkt/expander-mcp23017-obojsmerny-16-bit/
-
-10x tranzistor:
-https://techfun.sk/produkt/bjt-npn-tranzistor-2n2222-800ma/
 
 2x: bateroviy box
 https://www.laskakit.cz/bateriovy-box-2x18650-dratove-vyvody/
