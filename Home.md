@@ -6,18 +6,23 @@ Welcome to the ROBO wiki!
 * [Raspberry Pi 5 - 4GB RAM](https://www.raspberrypi.com/products/raspberry-pi-5/)
 * Raspberry Pi 5 Active Cooler
 * Raspberry Pi **32 GB** microSD card class A2
+* [SunFounder Robot HAT v4](https://docs.sunfounder.com/projects/robot-hat-v4/en/latest/)
 
 ## Movement:
 3x SERVO
 [4x Mecanum wheels - minimum 3V](https://allegro.sk/produkt/sada-kolies-mcnamum-pre-rover-4-x-vsesmerove-koleso-80-mm-4-x-dc-motor-72b5a9d7-cde5-4a42-836b-abc9fa6e4d5a?dd_referrer=https%3A%2F%2Fwww.google.com%2F&offerId=15387845075)
+[4CH Motor driver L9110](https://techfun.sk/produkt/l9110s-dc-motor-driver-pre-4-motory/)
 
 ## Sensors:
 [Flame detector - 5Channel](https://www.drotik-elektro.sk/arduino-platforma/7820-infracerveny-senzor-na-detekciu-plamena-5-kanalov.html)
 [Gyroscope](https://www.laskakit.cz/arduino-6dof-gyroskop-akcelerometr-mpu-6500-spi-iic/)
 
-
 ## Fan:
-[Mosfet - turn on / off Fan](https://techfun.sk/produkt/dual-mosfet-pwm-regulator-aod4184a/)
+[Mosfet AOD4184A - turn on / off Fan](https://techfun.sk/produkt/dual-mosfet-pwm-regulator-aod4184a/)
+[Fan 12V - 5.4W]()
+
+## Port Extender
+[]
 
 
 TODO:
