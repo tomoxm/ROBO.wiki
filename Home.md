@@ -16,6 +16,9 @@ Welcome to the ROBO wiki!
 [Gyroscope](https://www.laskakit.cz/arduino-6dof-gyroskop-akcelerometr-mpu-6500-spi-iic/)
 
 
+## Fan:
+[Mosfet - turn on / off Fan](https://techfun.sk/produkt/dual-mosfet-pwm-regulator-aod4184a/)
+
 
 TODO:
 
