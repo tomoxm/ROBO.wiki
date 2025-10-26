@@ -2,7 +2,7 @@ Welcome to the ROBO wiki!
 
 # Used hardware:
 
-## Main HW:
+## Main brain HW:
 * [Raspberry Pi 5 - 4GB RAM](https://www.raspberrypi.com/products/raspberry-pi-5/)
 * Raspberry Pi 5 Active Cooler
 * Raspberry Pi **32 GB** microSD card class A2
@@ -16,6 +16,8 @@ Welcome to the ROBO wiki!
 * [3x laser distance sensor](https://www.laskakit.cz/en/laserovy-senzor-vzdalenosti-vl53l1x-i2c/)
 * 3CH grayscale sensor
 * [Gyroscope MPU6500](https://www.laskakit.cz/arduino-6dof-gyroskop-akcelerometr-mpu-6500-spi-iic/)
+* rPi camera
+* 2x Servo for camera
 
 ## Fan section:
 * [1x Servo](https://techfun.sk/produkt/servo-motorcek-mg90s)
@@ -24,7 +26,7 @@ Welcome to the ROBO wiki!
 * [Battery box for Fan 3x18650](https://www.laskakit.cz/en/bateriovy-box-3x18650-dratove-vyvody/)
 * [Flame detector - 5Channel](https://www.drotik-elektro.sk/arduino-platforma/7820-infracerveny-senzor-na-detekciu-plamena-5-kanalov.html)
 
-## Port Extender
+## Port Extender - TODO (need to test)
 * []()
 3x extender:
 https://techfun.sk/produkt/expander-mcp23017-obojsmerny-16-bit/
