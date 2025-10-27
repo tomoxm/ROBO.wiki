@@ -1,14 +1,14 @@
 Welcome to the ROBO wiki!
 
-# Used hardware:
+# Used hardware
 
-## Main brain HW:
+## Main brain HW
 * [Raspberry Pi 5 - 4GB RAM](https://www.raspberrypi.com/products/raspberry-pi-5/)
 * Raspberry Pi 5 Active Cooler
 * Raspberry Pi **32 GB** microSD card class A2
 * [SunFounder Robot HAT v4](https://docs.sunfounder.com/projects/robot-hat-v4/en/latest/)
 
-## Movement:
+## Movement
 * [4x Mecanum wheels + motors (3V - 12V)](https://allegro.sk/produkt/sada-kolies-mcnamum-pre-rover-4-x-vsesmerove-koleso-80-mm-4-x-dc-motor-72b5a9d7-cde5-4a42-836b-abc9fa6e4d5a)
 * [4CH Motor driver L9110](https://techfun.sk/produkt/l9110s-dc-motor-driver-pre-4-motory/)
 
@@ -19,7 +19,7 @@ Welcome to the ROBO wiki!
 * rPi camera
 * 2x Servo for camera
 
-## Fan section:
+## Fan section
 * [1x Servo](https://techfun.sk/produkt/servo-motorcek-mg90s)
 * [Mosfet AOD4184A - turn on / off Fan](https://techfun.sk/produkt/dual-mosfet-pwm-regulator-aod4184a/)
 * [Fan 12V - 5.4W - 120mm](https://www.drotik-elektro.sk/arduino-platforma/177187-ventilator-120x25mm-12vdc.html)
