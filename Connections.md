@@ -22,7 +22,7 @@ PWMA -> PWM7 Robot Hat
 
 PWMB -> PWM6 Robot Hat
 
-STB -> 5V (active 1)
+STB -> 3V3 (active 1)
 
 Motor Driver TB6612FNG #1 A01 + A02 -> FrontRight (FR)
 
@@ -43,7 +43,7 @@ PWMA -> PWM4 Robot Hat
 
 PWMB -> PWM5 Robot Hat
 
-STB -> 5V (active 1)
+STB -> 3V3 (active 1)
 
 Motor Driver TB6612FNG A01 + A02 -> Rear Right (RR)
 
