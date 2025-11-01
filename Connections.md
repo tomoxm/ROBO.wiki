@@ -8,7 +8,7 @@ Rear Right (RR) -> Motor Driver #2  TB6612FNG A01 + A02
 
 Rear Left (RL) -> Motor Driver #2 TB6612FNG B01 + B02
 
-# Motor Driver TB6612FNG #1
+## Motor Driver TB6612FNG #1
 
 AIN1 -> CS (GPIO8)
 
@@ -29,7 +29,7 @@ Motor Driver TB6612FNG #1 A01 + A02 -> FrontRight (FR)
 Motor Driver TB6612FNG #1 B01 + B02 -> Front Left (FL)
 
 
-# Motor Driver TB6612FNG #2
+## Motor Driver TB6612FNG #2
 
 AIN1 -> Digital 0 Robot Hat
 
@@ -68,3 +68,5 @@ Motor Driver TB6612FNG B01 + B02 -> Rear Left (RL)
 3x Analog Outputs -> Robot Hat v4
 1x VCC ? ->
 1x GND ->
+
+#i2c Multiplexer (PCA9548A)
