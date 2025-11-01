@@ -10,23 +10,23 @@ Rear Left (RL) -> Motor Driver #2 TB6612FNG B01 + B02
 
 # Motor Driver TB6612FNG #1
 
-AIN1 -> Digital 0 Robot Hat
+AIN1 -> CS (GPIO8)
 
-AIN2 -> Digital 1 Robot Hat
+AIN2 -> SCK (GPIO11)
 
-BIN1 -> Digital 2 Robot Hat
+BIN1 -> MO (GPIO10)
 
-BIN2 -> Ditigal 3 Robot Hat
+BIN2 ->MI (GPIO9)
 
-PWMA -> PWM4 Robot Hat
+PWMA -> PWM7 Robot Hat
 
-PWMB -> PWM5 Robot Hat
+PWMB -> PWM6 Robot Hat
 
 STB -> 5V (active 1)
 
-Motor Driver TB6612FNG A01 + A02 -> Rear Right (RR)
+Motor Driver TB6612FNG #1 A01 + A02 -> FrontRight (FR)
 
-Motor Driver TB6612FNG B01 + B02 -> Rear Left (RL)
+Motor Driver TB6612FNG #1 B01 + B02 -> Front Left (FL)
 
 
 # Motor Driver TB6612FNG #2
