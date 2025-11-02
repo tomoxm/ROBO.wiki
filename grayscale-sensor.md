@@ -1,0 +1,1 @@
+grayscale on robothat connected to A0 A1 A2
