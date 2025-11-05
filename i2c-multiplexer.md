@@ -1,4 +1,4 @@
-TCA9548A Multiplexer I2C Address: 0x77
+TCA9548A Multiplexer I2C Address: 0x70
 
 ## 3x laser VL53L1X I2C
 
