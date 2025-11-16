@@ -11,14 +11,14 @@ Welcome to the ROBO wiki!
 ## Movement
 * [4x Mecanum wheels](https://allegro.sk/produkt/sada-kolies-mcnamum-pre-rover-4-x-vsesmerove-koleso-80-mm-4-x-dc-motor-72b5a9d7-cde5-4a42-836b-abc9fa6e4d5a)
 * [4x Motor with metal gear solid](https://techfun.sk/produkt/dc-motorcek-s-prevodovkou-3v-6v-kovove-prevody/)
-* [2x 4CH Motor driver L9110](https://techfun.sk/produkt/l9110s-dc-motor-driver-pre-4-motory/)
+* [2x Motor driver TB6612FNG](https://techfun.sk/produkt/motor-driver-tb6612fng)
 
 ## Positioning
 * [3x laser distance sensor](https://www.laskakit.cz/en/laserovy-senzor-vzdalenosti-vl53l1x-i2c/)
-* 3CH grayscale sensor
+* 3CH grayscale sensor (one from sunfounder robot)
 * [Gyroscope MPU6500](https://www.laskakit.cz/arduino-6dof-gyroskop-akcelerometr-mpu-6500-spi-iic/)
-* rPi camera
-* 2x Servo for camera
+* ~~rPi camera~~
+* ~~2x Servo for camera~~
 
 ## Fan section
 * [1x Servo PowerHD LF-20MG-270](https://botland.cz/standardni-serva/8404-servo-powerhd-lf-20mg-270-standard-6929131202708.html)
@@ -27,18 +27,6 @@ Welcome to the ROBO wiki!
 * [Battery box for Fan 3x18650](https://www.laskakit.cz/en/bateriovy-box-3x18650-dratove-vyvody/)
 * [Flame detector - 5Channel](https://www.drotik-elektro.sk/arduino-platforma/7820-infracerveny-senzor-na-detekciu-plamena-5-kanalov.html)
 
-## Port Extender - TODO (need to test)
-* []()
-3x extender:
-https://techfun.sk/produkt/expander-mcp23017-obojsmerny-16-bit/
-4x expander:
-https://www.laskakit.cz/pcf8574-i2c-8bit-i-o-expander/
-3x expander
-https://www.laskakit.cz/pcf8575-i2c-16-bit-i-o-expander/
-3x multiplexer
-https://techfun.sk/produkt/cd74hc4067-multiplexer-16-kanalov/
-3x multiplexer i2c
-https://techfun.sk/produkt/multiplexer-tca9548a-8-kanalov
-
-3x servo:
-https://techfun.sk/produkt/servo-motorcek-mg90s/
+## Port Extender 
+* [Digital PIN expander (for Flame detector)](https://www.laskakit.cz/en/pcf8574-i2c-8bit-i-o-expander/)
+* [i2c multiplexer (for 3x laser, 1x gyro, 1x pcf8574 Digital expander)](https://techfun.sk/produkt/multiplexer-tca9548a-8-kanalov/)
