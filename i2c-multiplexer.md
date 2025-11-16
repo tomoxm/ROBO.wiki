@@ -1,5 +1,7 @@
 # TCA9548A Multiplexer I2C Address: 0x70
 
+<img width="510" height="510" alt="image" src="https://github.com/user-attachments/assets/17ab4aba-0e34-4a3d-8115-1e7819bbabf8" />
+
 ## 3x laser VL53L1X I2C
 
 SC1+SD1 = LEFT LASER
