@@ -20,7 +20,7 @@ Welcome to the ROBO wiki!
 * 2x Servo for camera
 
 ## Fan section
-* [1x Servo](https://techfun.sk/produkt/servo-motorcek-mg90s)
+* [1x Servo PowerHD LF-20MG-270](https://botland.cz/standardni-serva/8404-servo-powerhd-lf-20mg-270-standard-6929131202708.html)
 * [Mosfet AOD4184A - turn on / off Fan](https://techfun.sk/produkt/dual-mosfet-pwm-regulator-aod4184a/)
 * [Fan 12V - 5.4W - 120mm](https://www.drotik-elektro.sk/arduino-platforma/177187-ventilator-120x25mm-12vdc.html)
 * [Battery box for Fan 3x18650](https://www.laskakit.cz/en/bateriovy-box-3x18650-dratove-vyvody/)
