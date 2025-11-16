@@ -9,8 +9,9 @@ Welcome to the ROBO wiki!
 * [SunFounder Robot HAT v4](https://docs.sunfounder.com/projects/robot-hat-v4/en/latest/)
 
 ## Movement
-* [4x Mecanum wheels + motors (3V - 12V)](https://allegro.sk/produkt/sada-kolies-mcnamum-pre-rover-4-x-vsesmerove-koleso-80-mm-4-x-dc-motor-72b5a9d7-cde5-4a42-836b-abc9fa6e4d5a)
-* [4CH Motor driver L9110](https://techfun.sk/produkt/l9110s-dc-motor-driver-pre-4-motory/)
+* [4x Mecanum wheels](https://allegro.sk/produkt/sada-kolies-mcnamum-pre-rover-4-x-vsesmerove-koleso-80-mm-4-x-dc-motor-72b5a9d7-cde5-4a42-836b-abc9fa6e4d5a)
+* [4x Motor with metal gear solid](https://techfun.sk/produkt/dc-motorcek-s-prevodovkou-3v-6v-kovove-prevody/)
+* [2x 4CH Motor driver L9110](https://techfun.sk/produkt/l9110s-dc-motor-driver-pre-4-motory/)
 
 ## Positioning
 * [3x laser distance sensor](https://www.laskakit.cz/en/laserovy-senzor-vzdalenosti-vl53l1x-i2c/)
