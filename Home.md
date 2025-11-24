@@ -1,5 +1,8 @@
 Welcome to the ROBO wiki!
 
+### Schematic can be found [here](https://app.cirkitdesigner.com/project/2b1cbfb8-95bf-47cc-a999-688ee5a06c6c).
+
+
 # Used hardware
 
 ## Main brain HW
