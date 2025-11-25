@@ -18,7 +18,7 @@ Welcome to the ROBO wiki!
 
 ## Positioning
 * [3x laser distance sensor](https://www.laskakit.cz/en/laserovy-senzor-vzdalenosti-vl53l1x-i2c/)
-* 3CH grayscale sensor (one from sunfounder robot)
+* [3CH grayscale sensor (one from sunfounder robot)](https://docs.sunfounder.com/projects/pico-4wd-v2/en/latest/module/grayscale_intro.html)
 * [Gyroscope MPU6500](https://www.laskakit.cz/arduino-6dof-gyroskop-akcelerometr-mpu-6500-spi-iic/)
 * ~~rPi camera~~
 * ~~2x Servo for camera~~
