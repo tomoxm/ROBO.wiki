@@ -2,7 +2,7 @@ Welcome to the ROBO wiki!
 
 ### Schematic can be found [here](https://app.cirkitdesigner.com/project/2b1cbfb8-95bf-47cc-a999-688ee5a06c6c).
 
-<img width="3000" height="1804" alt="ROBO-connections" src="https://github.com/user-attachments/assets/f5c2b390-4876-44a8-b5e4-82dbf241e296" />
+<img width="300" height="180" alt="ROBO-connections" src="https://github.com/user-attachments/assets/f5c2b390-4876-44a8-b5e4-82dbf241e296" />
 
 # Used hardware
 
