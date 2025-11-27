@@ -4,7 +4,7 @@ Welcome to the ROBO wiki!
 
 [Circuit](https://github.com/user-attachments/assets/f5c2b390-4876-44a8-b5e4-82dbf241e296)
 
-[![Alt text](https://github.com/user-attachments/assets/f5c2b390-4876-44a8-b5e4-82dbf241e296)](https://github.com/user-attachments/assets/f5c2b390-4876-44a8-b5e4-82dbf241e296n)
+[![Alt text](https://github.com/user-attachments/assets/f5c2b390-4876-44a8-b5e4-82dbf241e296)](https://github.com/user-attachments/assets/f5c2b390-4876-44a8-b5e4-82dbf241e296)
 
 
 # Used hardware
