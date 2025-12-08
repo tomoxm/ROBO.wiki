@@ -12,4 +12,6 @@
 ### 029+028 - RIGHT connector: **MD2 - FRONT RIGHT (FR)**
 ### 023+022 - 6 pin in order: MD2 -> PWMA - AIN2 - AIN 1 - PWMB - BIN2 - BIN1
 
+X21-20 - VM + GND (VM = 6V)
+
 <img width="513" height="724" alt="image" src="https://github.com/user-attachments/assets/a3b5ed70-9f61-4655-81b5-aa23e115211d" />
