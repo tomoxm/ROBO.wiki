@@ -13,12 +13,11 @@ Welcome to the ROBO wiki!
 * [Raspberry Pi 5 - 4GB RAM](https://www.raspberrypi.com/products/raspberry-pi-5/)
 * Raspberry Pi 5 Active Cooler
 * Raspberry Pi **32 GB** microSD card class A2
-* [SunFounder Robot HAT v4](https://docs.sunfounder.com/projects/robot-hat-v4/en/latest/)
+* [SunFounder Fusion HAT](https://docs.sunfounder.com/projects/fusion-hat/en/latest/)
 
 ## Movement
-* [4x Mecanum wheels](https://allegro.sk/produkt/sada-kolies-mcnamum-pre-rover-4-x-vsesmerove-koleso-80-mm-4-x-dc-motor-72b5a9d7-cde5-4a42-836b-abc9fa6e4d5a)
+* [4x Mecanum wheels 90mm]
 * [4x Motor with metal gear solid](https://techfun.sk/produkt/dc-motorcek-s-prevodovkou-3v-6v-kovove-prevody/)
-* [2x Motor driver TB6612FNG](https://techfun.sk/produkt/motor-driver-tb6612fng)
 
 ## Positioning
 * [3x laser distance sensor](https://www.laskakit.cz/en/laserovy-senzor-vzdalenosti-vl53l1x-i2c/)
